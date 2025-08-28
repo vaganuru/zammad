@@ -3,6 +3,7 @@
 <script setup lang="ts">
 import { onBeforeMount, onBeforeUnmount, watch } from 'vue'
 import { useRouter } from 'vue-router'
+import TicketsTodayWidget from '@/components/TicketsTodayWidget/TicketsTodayWidget.vue';
 
 import CommonImageViewer from '#shared/components/CommonImageViewer/CommonImageViewer.vue'
 import CommonNotifications from '#shared/components/CommonNotifications/CommonNotifications.vue'
