@@ -1,11 +1,11 @@
 # frozen_string_literal: true
+require_relative '../base_query_with_payload' # ensure base class is loaded
 
-module GQL
+module Gql
   module Queries
     module Tickets
       class Today < BaseQueryWithPayload
         type Types::TicketType.connection_type, null: false
-
         description "Returns tickets created today"
 
         def resolve
